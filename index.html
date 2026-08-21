@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KILDE | Premium Forest Retreat</title>
+    <!-- Syne & Inter Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="logo">
+            <a href="#">KILDE</a>
+        </div>
+        <nav class="nav-links">
+            <a href="#intro" class="nav-item">CONCEPT</a>
+            <a href="#spaces" class="nav-item">SPACES</a>
+            <a href="#experiences" class="nav-item">RITUALS</a>
+            <a href="#contact" class="nav-item">CONTACT</a>
+        </nav>
+        <div class="header-cta">
+            <button class="btn btn-text" onclick="document.getElementById('booking-dialog').showModal()">RESERVE</button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Open menu">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-nav">
+        <nav class="mobile-nav-links">
+            <a href="#intro" class="mobile-nav-item">CONCEPT</a>
+            <a href="#spaces" class="mobile-nav-item">SPACES</a>
+            <a href="#experiences" class="mobile-nav-item">RITUALS</a>
+            <a href="#contact" class="mobile-nav-item">CONTACT</a>
+        </nav>
+        <button class="btn btn-border mobile-nav-cta" onclick="toggleMobileMenu(); document.getElementById('booking-dialog').showModal()">RESERVE</button>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-subtitle">PREMIUM FOREST RETREAT</span>
+                    <h1 class="hero-title">PURE SPACE.<br>SLOW RHYTHM.</h1>
+                    <p class="hero-lead">Escape into stillness. KILDE is where Scandinavian functionalism meets Japanese aesthetics in the heart of the pine forest.</p>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="images/hero-image.jpg" alt="Minimalist wooden cabin in the forest" class="hero-img" loading="eager" fetchpriority="high">
+                </div>
+            </div>
+
+            <div class="scroll-indicator" id="scroll-indicator">
+                <span class="scroll-text">SCROLL DOWN</span>
+                <span class="scroll-line"></span>
+            </div>
+        </section>
+
+        <!-- Philosophy / Intro Section -->
+        <section id="intro" class="intro-section">
+            <div class="container">
+                <div class="intro-grid">
+                    <div class="intro-quote-container">
+                        <blockquote class="intro-quote">
+                            "Architecture should not compete with nature, but frame the experience of it."
+                        </blockquote>
+                    </div>
+                    <div class="intro-text-container">
+                        <p class="intro-p">
+                            KILDE (Danish and Norwegian for "source" or "spring") is a sanctuary for those seeking pure silence away from everyday noise. Crafted from natural pine and raw concrete, our open interiors invite the raw presence of nature within.
+                        </p>
+                        <p class="intro-p secondary">
+                            Each room and communal space is intentionally designed to cultivate slowing down, digital detox, and deep tranquility of mind.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Spaces Section (Sticky Split Screen) -->
+        <section id="spaces" class="spaces-section">
+            <div class="spaces-wrapper">
+
+                <!-- Left Sticky Column -->
+                <div class="spaces-text-column">
+                    <div class="sticky-content-container">
+                        <span class="section-label">OUR SPACES</span>
+
+                        <!-- Room info block 1 -->
+                        <div class="room-info is-active" data-room="1">
+                            <h2 class="room-title">01 / PINE SUITE</h2>
+                            <p class="room-description">Perched at the canopy level of towering pines, opening up to the forest with floor-to-ceiling glass walls. Handcrafted oak furnishings, natural organic textiles, and an integrated outdoor hot soaking tub await our guests.</p>
+                            <ul class="room-details">
+                                <li><span>Area:</span> 52 m²</li>
+                                <li><span>Capacity:</span> 2 Guests</li>
+                                <li><span>View:</span> Wilderness & Valley</li>
+                            </ul>
+                        </div>
+
+                        <!-- Room info block 2 -->
+                        <div class="room-info" data-room="2">
+                            <h2 class="room-title">02 / LAKESIDE HOUSE</h2>
+                            <p class="room-description">Set along the shores of a quiet woodland lake, this cabin embodies the calm of still water. A harmonious fusion of Japanese shoji screens and Scandinavian functionalism, offering the ideal sanctuary for reading and contemplation.</p>
+                            <ul class="room-details">
+                                <li><span>Area:</span> 64 m²</li>
+                                <li><span>Capacity:</span> 2 Guests</li>
+                                <li><span>View:</span> Lake & Play of Light</li>
+                            </ul>
+                        </div>
+
+                        <!-- Room info block 3 -->
+                        <div class="room-info" data-room="3">
+                            <h2 class="room-title">03 / CLIFF CABIN</h2>
+                            <p class="room-description">Balanced upon a rugged rock ledge, crafted from raw concrete and charred cedar (shou sugi ban). Dramatic vistas across the valley and complete seclusion from the outside world.</p>
+                            <ul class="room-details">
+                                <li><span>Area:</span> 48 m²</li>
+                                <li><span>Capacity:</span> 2 Guests</li>
+                                <li><span>View:</span> Mountain Ridge & Sunset</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Scrolling Column -->
+                <div class="spaces-images-column">
+                    <!-- Image 1 -->
+                    <div class="room-image-block" data-room="1" id="room-image-1">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80" alt="Pine Suite interior" class="room-img-el">
+                    </div>
+                    <!-- Image 2 -->
+                    <div class="room-image-block" data-room="2" id="room-image-2">
+                        <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1200&q=80" alt="Lakeside House interior" class="room-img-el">
+                    </div>
+                    <!-- Image 3 -->
+                    <div class="room-image-block" data-room="3" id="room-image-3">
+                        <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1200&q=80" alt="Cliff Cabin bathroom" class="room-img-el">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Retreat Experiences / Rituals Section -->
+        <section id="experiences" class="experiences-section">
+            <div class="container">
+                <div class="section-header-minimal">
+                    <span class="section-label">THE RITUALS</span>
+                    <h2 class="section-title-large">STILLNESS OF MIND</h2>
+                </div>
+
+                <div class="experiences-rows">
+                    <!-- Row 1 -->
+                    <div class="experience-row">
+                        <div class="exp-marker">01</div>
+                        <div class="exp-title-box">
+                            <h3 class="exp-title">FOREST BATHING</h3>
+                            <span class="exp-tag">SHINRIN-YOKU</span>
+                        </div>
+                        <p class="exp-desc">Guided sensory meditation amidst the pines. Reconnect with the sights, scents, and whispers of nature while restoring calm and lowering stress levels.</p>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="experience-row">
+                        <div class="exp-marker">02</div>
+                        <div class="exp-title-box">
+                            <h3 class="exp-title">HEAT & COLD</h3>
+                            <span class="exp-tag">SAUNA RITUAL</span>
+                        </div>
+                        <p class="exp-desc">Our wood-fired sauna followed by cold immersion in crisp mountain stream water invigorates circulation, detoxifies, and awakens deep physical relaxation.</p>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="experience-row">
+                        <div class="exp-marker">03</div>
+                        <div class="exp-title-box">
+                            <h3 class="exp-title">DIGITAL SILENCE</h3>
+                            <span class="exp-tag">OFF-GRID</span>
+                        </div>
+                        <p class="exp-desc">Our sanctuary offers no Wi-Fi or cellular signal. Upon arrival, we safely store your digital devices, allowing you to be wholly present in the moment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-label">CONTACT</span>
+                        <h2 class="contact-title">STEP INTO SILENCE</h2>
+                        <p class="contact-p">We welcome guests seeking renewal throughout all seasons. Have questions about our rituals or reservations? Feel free to get in touch.</p>
+                        <div class="contact-details">
+                            <p>hello@kilderetreat.com</p>
+                            <p>+36 80 123 4567</p>
+                            <p>Fenyves út 42., Badacsonytördemic</p>
+                        </div>
+                    </div>
+                    <div class="contact-newsletter">
+                        <span class="newsletter-label">NEWSLETTER REFLECTIONS</span>
+                        <p class="newsletter-p">Bi-weekly minimal essays on stillness, architecture, and slow living.</p>
+                        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you! You have subscribed to our newsletter.'); this.reset();">
+                            <input type="email" placeholder="Email address" required class="newsletter-input" aria-label="Email for newsletter">
+                            <button type="submit" class="btn btn-dark">SUBSCRIBE</button>
+                        </form>
+                    </div>
+                </div>
+
+                <footer class="site-footer">
+                    <p class="footer-copyright">&copy; 2026 KILDE Retreat. All rights reserved.</p>
+                    <p class="footer-branding">Warm Nordic Minimalism by Antigravity</p>
+                </footer>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Floating Booking Bar -->
+    <div class="booking-bar-wrapper">
+        <div class="booking-bar">
+            <form class="booking-form" onsubmit="event.preventDefault(); openBookingModal();">
+                <div class="form-group">
+                    <label>CHECK-IN</label>
+                    <div class="warm-datepicker" id="bar-checkin-container" data-position="up">
+                        <div class="datepicker-trigger" tabindex="0">
+                            <span class="datepicker-value">Select date</span>
+                            <input type="hidden" id="bar-checkin" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group-divider"></div>
+                <div class="form-group">
+                    <label>CHECK-OUT</label>
+                    <div class="warm-datepicker" id="bar-checkout-container" data-position="up">
+                        <div class="datepicker-trigger" tabindex="0">
+                            <span class="datepicker-value">Select date</span>
+                            <input type="hidden" id="bar-checkout" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group-divider"></div>
+                <div class="form-group">
+                    <label for="bar-guests">GUESTS</label>
+                    <select id="bar-guests">
+                        <option value="1">1 GUEST</option>
+                        <option value="2" selected>2 GUESTS</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-dark booking-submit">RESERVE</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Minimalist Dialog / Modal Overlay -->
+    <dialog id="booking-dialog" class="booking-dialog">
+        <div class="dialog-container">
+            <button class="dialog-close" onclick="document.getElementById('booking-dialog').close()" aria-label="Close">&times;</button>
+
+            <div class="dialog-content-wrapper">
+                <div id="booking-step-form">
+                    <span class="dialog-subtitle">RESERVATION</span>
+                    <h2 class="dialog-title">CONFIRM RESERVATION</h2>
+
+                    <form class="dialog-booking-form" onsubmit="event.preventDefault(); submitBooking();">
+                        <div class="dialog-form-row">
+                            <div class="dialog-field">
+                                <label>Check-in Date</label>
+                                <div class="warm-datepicker" id="modal-checkin-container" data-position="down">
+                                    <div class="datepicker-trigger" tabindex="0">
+                                        <span class="datepicker-value">Select date</span>
+                                        <input type="hidden" id="modal-checkin" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dialog-field">
+                                <label>Check-out Date</label>
+                                <div class="warm-datepicker" id="modal-checkout-container" data-position="down">
+                                    <div class="datepicker-trigger" tabindex="0">
+                                        <span class="datepicker-value">Select date</span>
+                                        <input type="hidden" id="modal-checkout" required>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dialog-form-row">
+                            <div class="dialog-field">
+                                <label for="modal-guests">Number of Guests</label>
+                                <select id="modal-guests">
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                </select>
+                            </div>
+                            <div class="dialog-field">
+                                <label for="modal-room">Cabin / Suite</label>
+                                <select id="modal-room">
+                                    <option value="1">01 / Pine Suite</option>
+                                    <option value="2">02 / Lakeside House</option>
+                                    <option value="3">03 / Cliff Cabin</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="dialog-field">
+                            <label for="modal-name">Full Name</label>
+                            <input type="text" id="modal-name" required placeholder="e.g. Eleanor Vance">
+                        </div>
+
+                        <div class="dialog-field">
+                            <label for="modal-email">Email Address</label>
+                            <input type="email" id="modal-email" required placeholder="e.g. eleanor@example.com">
+                        </div>
+
+                        <button type="submit" class="btn btn-dark btn-block dialog-submit-btn">SUBMIT RESERVATION REQUEST</button>
+                    </form>
+                </div>
+
+                <!-- Success Screen (hidden by default) -->
+                <div id="booking-step-success" class="booking-success-screen" style="display: none;">
+                    <div class="success-icon-wrapper">
+                        <span class="success-icon"></span>
+                    </div>
+                    <h3 class="success-title">RESERVATION SUBMITTED</h3>
+                    <p class="success-p">Thank you for your inquiry. We will contact you within 24 hours at the provided email address to confirm your reservation and share details.</p>
+                    <button class="btn btn-dark" onclick="closeBookingDialog()">CLOSE</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
